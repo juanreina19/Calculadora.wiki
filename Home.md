@@ -1,6 +1,8 @@
-Welcome to the Calculadora wiki!
+# Welcome to the Calculadora wiki!
 
-Este proyecto cuenta con lo siguiente:
+***
+
+## Este proyecto cuenta con lo siguiente:
 
 1. Requerimientos funcionales y no funcionales.
 2. Priorización de atributos de calidad.
