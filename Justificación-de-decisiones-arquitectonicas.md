@@ -6,13 +6,13 @@ El diseño de la **calculadora sin operadores aritméticos** se basa en principi
 
 ### **1. Uso de Algoritmos Alternativos en Lugar de Operadores Aritméticos**  
 🔹 **Decisión:** Implementar las operaciones matemáticas utilizando estructuras lógicas y algoritmos basados en sumas repetitivas, restas sucesivas, desplazamientos de bits, entre otros.  
-🔹 **Justificación:** Se debe cumplir con el requisito de **no usar operadores aritméticos (+, -, *, /)**, lo que obliga a implementar métodos alternativos que respeten la lógica matemática.  
+> Se debe cumplir con el requisito de **no usar operadores aritméticos (+, -, *, /)**, lo que obliga a implementar métodos alternativos que respeten la lógica matemática.  
 
 ---
 
 ### **2. Diseño Modular con Funciones Específicas**  
-🔹 **Decisión:** Implementar cada operación matemática en una función independiente dentro de un módulo.  
-🔹 **Justificación:**  
+**Decisión:** Implementar cada operación matemática en una función independiente dentro de un módulo.  
+
 > Facilita la **mantenibilidad** y permite la adición de nuevas operaciones sin afectar las existentes.  
 > Sigue buenas prácticas de **programación modular**, cumpliendo con (RNF3).  
 > Permite realizar **pruebas unitarias** de cada operación de manera independiente.  
@@ -20,16 +20,16 @@ El diseño de la **calculadora sin operadores aritméticos** se basa en principi
 ---
 
 ### **3. Uso de un Bucle Interactivo para la Ejecución Continua**  
-🔹 **Decisión:** Implementar un **bucle while** que permita realizar múltiples operaciones sin reiniciar el programa.  
-🔹 **Justificación:**  
+**Decisión:** Implementar un **bucle while** que permita realizar múltiples operaciones sin reiniciar el programa.  
+
 > Mejora la **experiencia del usuario** (RNF1), evitando interrupciones innecesarias.  
 > Permite una interacción fluida y mantiene la ejecución del programa hasta que el usuario decida salir (RF5, RF6).  
 
 ---
 
 ### **4. Validación y Manejo de Errores en la Entrada de Datos**  
-🔹 **Decisión:** Implementar validaciones en la entrada de datos para evitar fallos en la ejecución.  
-🔹 **Justificación:**  
+**Decisión:** Implementar validaciones en la entrada de datos para evitar fallos en la ejecución.  
+  
 > Evita errores por ingreso de caracteres no numéricos o valores no permitidos.  
 > Maneja correctamente excepciones como **división por cero**, asegurando la **robustez** del sistema (RNF4).  
 
