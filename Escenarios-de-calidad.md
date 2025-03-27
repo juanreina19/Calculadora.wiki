@@ -1,6 +1,6 @@
 ## Escenarios de Calidad
 
-### 🚀 **Escenario 1: Eficiencia y Rendimiento**
+###  **Escenario 1: Eficiencia y Rendimiento**
 | **Atributo de Calidad** | Eficiencia |
 |-------------------------|-----------|
 | **Fuente** | Usuario ejecutando operaciones en la calculadora |
@@ -10,7 +10,7 @@
 
 ---
 
-### 🔧 **Escenario 2: Modularidad y Extensibilidad**
+###  **Escenario 2: Modularidad y Extensibilidad**
 | **Atributo de Calidad** | Mantenibilidad |
 |-------------------------|---------------|
 | **Fuente** | Desarrollador agregando nuevas operaciones matemáticas |
@@ -20,7 +20,7 @@
 
 ---
 
-### ⚠️ **Escenario 3: Manejo de Errores y Robustez**
+###  **Escenario 3: Manejo de Errores y Robustez**
 | **Atributo de Calidad** | Robustez |
 |-------------------------|---------|
 | **Fuente** | Usuario ingresando datos no válidos (texto en vez de números, división por cero, etc.) |
@@ -30,7 +30,7 @@
 
 ---
 
-### ⭐ **Escenario 4: Interfaz de Usuario Clara e Intuitiva**
+###  **Escenario 4: Interfaz de Usuario Clara e Intuitiva**
 | **Atributo de Calidad** | Usabilidad |
 |-------------------------|-----------|
 | **Fuente** | Usuario utilizando la calculadora |
@@ -40,7 +40,7 @@
 
 ---
 
-### 🌎 **Escenario 5: Portabilidad y Compatibilidad**
+###  **Escenario 5: Portabilidad y Compatibilidad**
 | **Atributo de Calidad** | Portabilidad |
 |-------------------------|-------------|
 | **Fuente** | Usuario ejecutando el programa en distintos entornos |
