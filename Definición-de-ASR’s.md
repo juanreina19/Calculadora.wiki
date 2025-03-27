@@ -2,9 +2,9 @@ Definición de ASR’s (Arquitectural Significant Requirements - Requerimientos 
 Los ASR’s son aquellos requerimientos que impactan directamente en las decisiones de diseño y arquitectura del software. Para la calculadora sin operadores aritméticos, estos son los ASR’s clave:
 
 1. Eficiencia y Rendimiento 🚀
-* Descripción: El sistema debe procesar cada operación matemática en menos de 2 segundos, asegurando una ejecución rápida.
-* Impacto: Afecta la elección de estructuras de datos y algoritmos eficientes para realizar cálculos sin operadores aritméticos.
-* Relacionado con: (RNF2)
+> * Descripción: El sistema debe procesar cada operación matemática en menos de 2 segundos, asegurando una ejecución rápida.
+> * Impacto: Afecta la elección de estructuras de datos y algoritmos eficientes para realizar cálculos sin operadores aritméticos.
+> * Relacionado con: (RNF2)
 
 2. Modularidad y Extensibilidad 🔧
 * Descripción: La arquitectura del software debe permitir la adición de nuevas operaciones matemáticas sin modificar el código existente.
