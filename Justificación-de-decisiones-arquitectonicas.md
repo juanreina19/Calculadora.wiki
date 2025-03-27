@@ -36,8 +36,8 @@ El diseño de la **calculadora sin operadores aritméticos** se basa en principi
 ---
 
 ### **5. Compatibilidad con Python 3.6 o Superior**  
-🔹 **Decisión:** Escribir el código utilizando sintaxis compatible con Python 3.6 o versiones superiores.  
-🔹 **Justificación:**  
+**Decisión:** Escribir el código utilizando sintaxis compatible con Python 3.6 o versiones superiores.  
+
 > Garantiza la **portabilidad** del programa en distintos entornos (RNF5).  
 > Evita el uso de características exclusivas de versiones más recientes que puedan afectar la compatibilidad.  
 
