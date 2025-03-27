@@ -10,6 +10,6 @@
 4. [Escenarios de calidad.](./Escenarios-de-Calidad)
 5. [Justificación de decisiones arquitectonicas.](./Justificación-de-decisiones-arquitectonicas)
 6. [Uso de Github para el versionamiento.](./)
-7. [Plan de pruebas unitarias para cada operación.](./)
-8. [Pruebas funcionales para asegurar el correcto ingreso y salida de datos.](./)
+7. [Plan de pruebas unitarias para cada operación.](./pruebas-unitarias)
+8. [Pruebas funcionales para asegurar el correcto ingreso y salida de datos.](./pruebas-funcionales)
 9. [Demostración del software en ejecución.](./)
