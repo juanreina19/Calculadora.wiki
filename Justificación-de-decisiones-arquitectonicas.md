@@ -5,7 +5,7 @@ El diseño de la **calculadora sin operadores aritméticos** se basa en principi
 ---
 
 ### **1. Uso de Algoritmos Alternativos en Lugar de Operadores Aritméticos**  
-🔹 **Decisión:** Implementar las operaciones matemáticas utilizando estructuras lógicas y algoritmos basados en sumas repetitivas, restas sucesivas, desplazamientos de bits, entre otros.  
+**Decisión:** Implementar las operaciones matemáticas utilizando estructuras lógicas y algoritmos basados en sumas repetitivas, restas sucesivas, desplazamientos de bits, entre otros.  
 > Se debe cumplir con el requisito de **no usar operadores aritméticos (+, -, *, /)**, lo que obliga a implementar métodos alternativos que respeten la lógica matemática.  
 
 ---
