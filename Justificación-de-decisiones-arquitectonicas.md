@@ -42,7 +42,3 @@ El diseño de la **calculadora sin operadores aritméticos** se basa en principi
 ✅ Evita el uso de características exclusivas de versiones más recientes que puedan afectar la compatibilidad.  
 
 ---
-
-Estas decisiones aseguran que el sistema sea **eficiente, modular, robusto y fácil de usar**, cumpliendo con los requerimientos funcionales y no funcionales establecidos. 🚀  
-
-Si necesitas que lo organice en una tabla para GitHub, dime. 😊
