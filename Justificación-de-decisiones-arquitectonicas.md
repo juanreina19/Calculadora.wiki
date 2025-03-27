@@ -13,32 +13,32 @@ El diseño de la **calculadora sin operadores aritméticos** se basa en principi
 ### **2. Diseño Modular con Funciones Específicas**  
 🔹 **Decisión:** Implementar cada operación matemática en una función independiente dentro de un módulo.  
 🔹 **Justificación:**  
-✅ Facilita la **mantenibilidad** y permite la adición de nuevas operaciones sin afectar las existentes.  
-✅ Sigue buenas prácticas de **programación modular**, cumpliendo con (RNF3).  
-✅ Permite realizar **pruebas unitarias** de cada operación de manera independiente.  
+> Facilita la **mantenibilidad** y permite la adición de nuevas operaciones sin afectar las existentes.  
+> Sigue buenas prácticas de **programación modular**, cumpliendo con (RNF3).  
+> Permite realizar **pruebas unitarias** de cada operación de manera independiente.  
 
 ---
 
 ### **3. Uso de un Bucle Interactivo para la Ejecución Continua**  
 🔹 **Decisión:** Implementar un **bucle while** que permita realizar múltiples operaciones sin reiniciar el programa.  
 🔹 **Justificación:**  
-✅ Mejora la **experiencia del usuario** (RNF1), evitando interrupciones innecesarias.  
-✅ Permite una interacción fluida y mantiene la ejecución del programa hasta que el usuario decida salir (RF5, RF6).  
+> Mejora la **experiencia del usuario** (RNF1), evitando interrupciones innecesarias.  
+> Permite una interacción fluida y mantiene la ejecución del programa hasta que el usuario decida salir (RF5, RF6).  
 
 ---
 
 ### **4. Validación y Manejo de Errores en la Entrada de Datos**  
 🔹 **Decisión:** Implementar validaciones en la entrada de datos para evitar fallos en la ejecución.  
 🔹 **Justificación:**  
-✅ Evita errores por ingreso de caracteres no numéricos o valores no permitidos.  
-✅ Maneja correctamente excepciones como **división por cero**, asegurando la **robustez** del sistema (RNF4).  
+> Evita errores por ingreso de caracteres no numéricos o valores no permitidos.  
+> Maneja correctamente excepciones como **división por cero**, asegurando la **robustez** del sistema (RNF4).  
 
 ---
 
 ### **5. Compatibilidad con Python 3.6 o Superior**  
 🔹 **Decisión:** Escribir el código utilizando sintaxis compatible con Python 3.6 o versiones superiores.  
 🔹 **Justificación:**  
-✅ Garantiza la **portabilidad** del programa en distintos entornos (RNF5).  
-✅ Evita el uso de características exclusivas de versiones más recientes que puedan afectar la compatibilidad.  
+> Garantiza la **portabilidad** del programa en distintos entornos (RNF5).  
+> Evita el uso de características exclusivas de versiones más recientes que puedan afectar la compatibilidad.  
 
 ---
