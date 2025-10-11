@@ -13,3 +13,4 @@
 7. [Plan de pruebas unitarias para cada operación.](./pruebas-unitarias)
 8. [Pruebas funcionales para asegurar el correcto ingreso y salida de datos.](./pruebas-funcionales)
 9. [Demostración del software en ejecución.](./)
+10. [prueba](./prueba-page)
